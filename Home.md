@@ -1,4 +1,4 @@
-# Welcome to the ads wiki!# 
+# Welcome to the ads wiki!
 
 UML html version:  [[http://faculty.uml.edu/klevasseur/ads-html/]]
    
